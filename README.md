@@ -170,12 +170,7 @@ Set up the following credentials in n8n:
 
 ### 4. Update Webhook URLs
 
-Replace webhook URLs in workflows with your n8n instance URLs:
-- Workflow 1: `/webhook/dffbb075-68cc-4250-82b5-44c8a5fe5a57`
-- Workflow 2: `/webhook/LEAD`
-- Workflow 3: `/webhook/forms`
-- Workflow 4: `/webhook/agent`
-- Workflow 3b: `/webhook/formsvacant`
+Replace webhook URLs in workflows
 
 ### 5. Activate Workflows
 
